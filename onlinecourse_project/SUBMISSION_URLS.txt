@@ -1,0 +1,22 @@
+Replace <username> and <repo> with your GitHub username and repository name.
+
+Task 1:
+https://github.com/<username>/<repo>/blob/main/onlinecourse/models.py
+
+Task 2:
+https://github.com/<username>/<repo>/blob/main/onlinecourse/admin.py
+
+Task 4:
+https://github.com/<username>/<repo>/blob/main/onlinecourse/templates/onlinecourse/course_details_bootstrap.html
+
+Task 5:
+https://github.com/<username>/<repo>/blob/main/onlinecourse/views.py
+
+Task 6:
+https://github.com/<username>/<repo>/blob/main/onlinecourse/urls.py
+
+Task 3 screenshot:
+03-admin-site.png
+
+Task 7 screenshot:
+07-final.png
